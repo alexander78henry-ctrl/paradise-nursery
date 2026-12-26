@@ -148,11 +148,13 @@ export function Navbar() {
       <h2>Paradise Nursery 🌿</h2>
 
       <div style={styles.navLinks}>
-        <a href="/">Home</a>
-        <a href="/plants">Plants</a>
-        <a href="/cart">
-          🛒 Cart ({cartQuantity})
-        </a>
+        <Link to="/" style={{ color: 'white' }}>Home</Link>
+
+<Link to="/plants" style={{ color: 'white' }}>Plants</Link>
+
+<Link to="/cart" style={{ color: 'white' }}>
+  🛒 Cart ({cartQuantity})
+</Link>
       </div>
     </nav>
   );
