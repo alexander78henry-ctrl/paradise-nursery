@@ -1,11 +1,13 @@
 
 import React from 'react';
-import './App.css';
+import { Routes, Route, useNavigate } from 'react-router-dom';
 
-function App() {
-  const handleGetStarted = () => {
-    window.location.href = '#plants';
-  };
+import './App.css';
+import ProductList from './ProductList';
+import CartItem from './CartItem';
+
+function Home() {
+  const navigate = useNavigate();
 
   return (
     <div className="landing-page">
@@ -20,12 +22,22 @@ function App() {
 
         <button
           className="get-started-btn"
-          onClick={handleGetStarted}
+          onClick={() => navigate('/plants')}
         >
           Get Started
         </button>
       </div>
     </div>
+  );
+}
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/plants" element={<ProductList />} />
+      <Route path="/cart" element={<CartItem />} />
+    </Routes>
   );
 }
 
