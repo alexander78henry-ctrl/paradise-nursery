@@ -111,7 +111,9 @@ function CartItem() {
                 Checkout
               </button>
 
-              <Link to="/plants" style={styles.continueButton}>
+             <Link to="/plants" style={styles.continueButton}>
+  Continue Shopping
+</Link>
             </div>
           </>
         )}
