@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 
 import {
@@ -34,9 +35,9 @@ function CartItem() {
             <h2>Your cart is empty!</h2>
             <p>Discover our beautiful collection of houseplants.</p>
 
-            <a href="/plants" style={styles.continueButton}>
-              Continue Shopping
-            </a>
+            <Link to="/plants" style={styles.continueButton}>
+  Continue Shopping
+</Link>
           </div>
         ) : (
           <>
